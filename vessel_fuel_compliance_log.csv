@@ -1,1 +1,8 @@
 
+Record_ID,Date,Port_Location,Vessel_Name,IMO_Number,Fuel_Grade,Quantity_MT,Sulfur_Content_Pct,BDN_Verified,Sample_Seal_ID,Compliance_Status,Audit_Remarks
+FC-1001,2026-11-01,Jubail Commercial Port,MV Arabian Star,9451234,VLSFO,1250.5,0.42,Yes,SL-8841,Compliant,All documents verified and complete
+FC-1002,2026-11-01,Ras Tanura Terminal,MT Gulf Horizon,9328765,MGO,480.0,0.08,Yes,SL-8842,Compliant,Passed laboratory and BDN check
+FC-1003,2026-11-02,Dammam King Abdulaziz Port,MV Red Sea Voyager,9510987,VLSFO,950.0,0.58,Yes,SL-8843,Non-Compliant - Escalated,Sulfur content exceeds 0.50% IMO limit; flagged for QHSE review
+FC-1004,2026-11-02,Jubail Industrial Port,MT Al Yamamah,9284512,VLSFO,1600.0,0.45,No,SL-8844,Pending Documentation,Missing signed Bunker Delivery Note (BDN); requested from vessel agent
+FC-1005,2026-11-03,Yanbu Commercial Port,MV Desert Pearl,9601122,MGO,320.5,0.09,Yes,SL-8845,Compliant,Verified and archived in master tracker
+FC-1006,2026-11-03,Ras Tanura Terminal,MT Najd Carrier,9390041,VLSFO,2100.0,0.48,Yes,Missing,Data Discrepancy,Sample seal ID missing from field log; inspector contacted for correction
