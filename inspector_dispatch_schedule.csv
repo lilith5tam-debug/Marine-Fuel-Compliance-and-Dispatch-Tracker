@@ -1,1 +1,7 @@
 
+Dispatch_ID,Date,Shift_Window,Inspector_Name,Assigned_Vessel,Port_Berth,Task_Type,Dispatch_Status,Notes
+DSP-501,2026-11-01,06:00 - 14:00,Ahmed Al-Harbi,MV Arabian Star,Jubail - Berth 4,Bunker Quantity & Sample Survey,Completed,Report submitted on time
+DSP-502,2026-11-01,08:00 - 16:00,Tariq Mansour,MT Gulf Horizon,Ras Tanura - Pier 2,Fuel Compliance Audit,Completed,No delays
+DSP-503,2026-11-02,06:00 - 14:00,Ahmed Al-Harbi,MV Red Sea Voyager,Dammam - Berth 9,Sulfur & BDN Verification,Completed - Flagged,Escalated non-compliance alert to supervisor
+DSP-504,2026-11-02,14:00 - 22:00,Sami Al-Otaibi,MT Al Yamamah,Jubail - Berth 11,Bunker Survey,In Progress,Awaiting agent signature on BDN
+DSP-505,2026-11-03,07:00 - 15:00,Tariq Mansour,MV Desert Pearl,Yanbu - Berth 3,Pre-Bunkering Inspection,Scheduled,Transport and port pass confirmed
